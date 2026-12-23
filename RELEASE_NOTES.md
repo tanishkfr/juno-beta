@@ -37,7 +37,7 @@
 
 | File | Size |
 |---|---:|
-| `juno-0.5.3-rc.1-setup.exe` | 156,002,840 bytes (148.8 MiB) |
+| `juno-0.5.3-rc.1-setup.exe` | 156,002,342 bytes (148.8 MiB) |
 
 https://github.com/tanishkfr/juno-beta/releases/tag/v0.5.3-rc.1
 
@@ -51,7 +51,7 @@ Get-Content .\SHA256SUMS.txt
 Expected:
 
 ```text
-9A07B01B285526C71C4D8B4302830492A5EA5D09BB70B9691529FFFEA7B40D6E  juno-0.5.3-rc.1-setup.exe
+8B46097B7BB6A582844A5E9C7880A84CFE28E25DB3D0C9183FE07BB59DE34EF3  juno-0.5.3-rc.1-setup.exe
 ```
 
 ## Updates

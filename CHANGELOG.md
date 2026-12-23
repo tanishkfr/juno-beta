@@ -31,7 +31,7 @@ While you were away: Juno tells you what happened when you come back.
 ### Distribution
 
 - Windows 11 x64, unsigned installer.
-- SHA-256: `9A07B01B285526C71C4D8B4302830492A5EA5D09BB70B9691529FFFEA7B40D6E`.
+- SHA-256: `8B46097B7BB6A582844A5E9C7880A84CFE28E25DB3D0C9183FE07BB59DE34EF3`.
 
 ## v0.5.2 Beta — 2026-11-20
 

@@ -9,13 +9,13 @@
   "platform": "win32-x64",
   "supportedWindows": "Windows 11 x64",
   "releaseDate": "2026-12-23",
-  "sourceCommit": "56b5bc8a93c30c6b01d32b5fcbfa09d567db0997",
+  "sourceCommit": "10e45894293606b5f49fd92377138fa5ccaeba20",
   "sourceAvailability": "Private application source is not part of this distribution repository. Only public release documentation and metadata are published here.",
   "artifactProvenance": {
     "qualifiedCandidate": "0.5.3-rc.1",
     "qualifiedCompactArtifact": "release/juno-0.5.3-rc.1-setup.exe",
     "publicationMethod": "Upload the recorded production installer byte for byte.",
-    "verification": "Built from commit 56b5bc8a. Behaviour was checked on the Juno Test build of the previous commit, which differs only in the version label shown in the app; this production installer was built only, not installed or launched."
+    "verification": "Built from commit 10e45894. Behaviour was checked on a Juno Test build two commits earlier, which differs only in the version label and the wording of error messages; this production installer was built only, not installed or launched."
   },
   "buildIdentity": "Juno",
   "appId": "com.agent.app",
@@ -34,8 +34,8 @@
     {
       "variant": "compact",
       "fileName": "juno-0.5.3-rc.1-setup.exe",
-      "bytes": 156002840,
-      "sha256": "9a07b01b285526c71c4d8b4302830492a5ea5d09bb70b9691529fffea7b40d6e",
+      "bytes": 156002342,
+      "sha256": "8b46097b7bb6a582844a5e9c7880a84cfe28e25db3d0c9183fe07bb59de34ef3",
       "default": true,
       "provenance": "Production compact installer, build only.",
       "includes": [

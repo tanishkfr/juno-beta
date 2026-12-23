@@ -13,7 +13,7 @@ not match what you see, check [KNOWN_ISSUES.md](KNOWN_ISSUES.md) and the
 - **A supported provider account** for external models. Juno does not include model capacity,
   subscriptions or quota.
 - **Network access** for provider calls and optional runtime downloads.
-- **Disk space.** The installer is 156,002,840 bytes (148.8 MiB); the installed application and
+- **Disk space.** The installer is 156,002,342 bytes (148.8 MiB); the installed application and
   bundled runtimes need additional space.
 - **No administrator rights required.** The installer is per-user.
 - **OMP is required for Code execution.** Boreal, Ariadne and Codex are bundled; OMP is not.
@@ -24,7 +24,7 @@ One installer is published for this release:
 
 | File | Size |
 |---|---:|
-| `juno-0.5.3-rc.1-setup.exe` | 156,002,840 bytes |
+| `juno-0.5.3-rc.1-setup.exe` | 156,002,342 bytes |
 
 Download it and `SHA256SUMS.txt` from the official release:
 
@@ -42,7 +42,7 @@ Get-Content .\SHA256SUMS.txt
 Expected:
 
 ```text
-9A07B01B285526C71C4D8B4302830492A5EA5D09BB70B9691529FFFEA7B40D6E  juno-0.5.3-rc.1-setup.exe
+8B46097B7BB6A582844A5E9C7880A84CFE28E25DB3D0C9183FE07BB59DE34EF3  juno-0.5.3-rc.1-setup.exe
 ```
 
 If the hash does not match, delete the file and download it again.
@@ -81,7 +81,7 @@ The checksum proves integrity, not who built the file.
 ## First run and providers
 
 1. Complete onboarding: profile, starting companion, optional capabilities.
-2. Connect at least one provider in **Settings → Providers**.
+2. Connect at least one provider in **Settings → AI providers**.
 3. Provider accounts, subscriptions, quotas and network access are your responsibility.
 4. For ChatGPT-plan Codex, use the official Codex sign-in. Juno does not redirect it to a
    billable API key.
