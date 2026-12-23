@@ -1,6 +1,6 @@
-# Security and integrity â€” Juno v0.5.1 Beta
+# Security and integrity â€” Juno v0.5.3 Beta
 
-Version `0.5.1-rc.1` Â· Windows 11 x64 Â· Unsigned Â· Manual updates
+Version `0.5.3-rc.1` Â· Windows 11 x64 Â· Unsigned Â· Manual updates
 
 ## Signing status
 
@@ -17,12 +17,12 @@ installer as signed, trusted by SmartScreen, or publisher-verified.
 
 | File | Bytes | SHA-256 |
 |---|---:|---|
-| `juno-0.5.1-rc.1-setup.exe` | 261,849,280 | `A4375A29888956BE688ADB1BC714A10D2F84B04BCB349676ABCA9B0CED3B09BF` |
+| `juno-0.5.3-rc.1-setup.exe` | 156,002,840 | `9A07B01B285526C71C4D8B4302830492A5EA5D09BB70B9691529FFFEA7B40D6E` |
 
 Verify:
 
 ```powershell
-Get-FileHash .\juno-0.5.1-rc.1-setup.exe -Algorithm SHA256
+Get-FileHash .\juno-0.5.3-rc.1-setup.exe -Algorithm SHA256
 ```
 
 Download only from:
@@ -51,22 +51,9 @@ neither is a substitute for Authenticode.
 
 ## Update behaviour
 
-- Installation and updates are **manual** in this beta.
-- Juno may check an Ed25519-signed release metadata feed and show the released
-  version and notes. Metadata is verified with a public key pinned in the build.
-- Juno **never downloads or executes an installer** from that feed.
-  `electron-updater` is not pointed at a live automatic-install feed; the
-  packaged `app-update.yml` uses the reserved host `updates.invalid`.
-- In manual mode the updater announces an available release and opens the approved
-  release page. It does not fetch the installer.
-- A signed announcement may carry its own HTTPS download page. It is validated
-  before it is opened; invalid signatures and non-HTTPS or credential-bearing
-  URLs are refused, and the buildâ€™s trusted page remains the fallback.
-- The in-app **Verify downloaded installer** action hashes a file you select and
-  compares it with a checksum file you select. It refuses a malformed file, a
-  checksum mismatch, an unknown channel and an unapproved downgrade.
-- The signed automatic-installer upgrade path is **not qualified** and must not be
-  represented as working. The announcement feed is not an automatic updater.
+Juno 0.5.2 and later can update themselves from a signed feed once a release is announced there: Juno downloads it and installs it when you choose **Update & Restart**. Juno 0.5.1 and older cannot; install 0.5.3 by hand once.
+The feed is verified with a public key built into the app before anything is downloaded, and the
+installer's size and SHA-256 must match the signed record.
 
 ## Runtime and data handling
 
@@ -99,7 +86,7 @@ Please report security problems privately. Do not open a public issue with explo
 details.
 
 1. **Email `madebytanishk@gmail.com`** with:
-   - the Juno version (`0.5.1-rc.1`) and Windows build;
+   - the Juno version (`0.5.3-rc.1`) and Windows build;
    - the affected area (installer, local server, permissions, provider handling,
      update metadata, Code/Mission boundary);
    - reproduction steps and impact;

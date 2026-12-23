@@ -1,21 +1,21 @@
 {
   "schema": "juno-release-artifacts-1",
   "product": "Juno",
-  "version": "0.5.1",
-  "buildCandidate": "0.5.1-rc.1",
-  "releaseTitle": "Juno v0.5.1 Beta — Security & Reliability",
+  "version": "0.5.3",
+  "buildCandidate": "0.5.3-rc.1",
+  "releaseTitle": "Juno v0.5.3 Beta — While you were away",
   "releaseType": "public-beta",
   "channel": "beta",
   "platform": "win32-x64",
   "supportedWindows": "Windows 11 x64",
-  "releaseDate": "2026-11-16",
-  "sourceCommit": "f91f2ebd1a6f82de4a8b96ebf89c29ff16fa017d",
+  "releaseDate": "2026-12-23",
+  "sourceCommit": "56b5bc8a93c30c6b01d32b5fcbfa09d567db0997",
   "sourceAvailability": "Private application source is not part of this distribution repository. Only public release documentation and metadata are published here.",
   "artifactProvenance": {
-    "qualifiedCandidate": "0.5.1-rc.1",
-    "qualifiedCompactArtifact": "release/juno-0.5.1-rc.1-setup.exe",
-    "publicationMethod": "Byte-identical copy of the qualified production installer, uploaded without modifying its contents.",
-    "verification": "The qualified installer was built from frozen source f91f2ebd, embedded sourceCommit f91f2ebd and appId com.agent.app, installed on the test identity, and upgraded in place over a genuine v0.5.0-rc.1 profile in an isolated standard Windows user."
+    "qualifiedCandidate": "0.5.3-rc.1",
+    "qualifiedCompactArtifact": "release/juno-0.5.3-rc.1-setup.exe",
+    "publicationMethod": "Upload the recorded production installer byte for byte.",
+    "verification": "Built from commit 56b5bc8a. Behaviour was checked on the Juno Test build of the previous commit, which differs only in the version label shown in the app; this production installer was built only, not installed or launched."
   },
   "buildIdentity": "Juno",
   "appId": "com.agent.app",
@@ -25,22 +25,19 @@
     "smartScreenReputation": false
   },
   "updates": {
-    "mode": "manual",
-    "electronUpdater": "inert (app-update.yml uses updates.invalid)",
-    "announcementFeed": "https://tanishkfr.github.io/juno-update-feed/latest.juno.json",
-    "signedMetadata": "Ed25519-signed announcement only; never downloads or executes an installer",
-    "signedAutomaticInstallerUpgrade": "not qualified",
-    "announcedVersion": "0.4.2-rc.3",
-    "versionNote": "The production signing key is unavailable on the build host. The signed feed remains unchanged at 0.4.2-rc.3. v0.5.1 is a manual GitHub/website download and no in-app announcement is expected."
+    "mode": "signed in-app update for 0.5.2 and later",
+    "announcementFeed": "https://tanishkfr.github.io/juno-update-feed/v2/beta/latest.juno.json",
+    "announcedVersion": "0.5.2-rc.1",
+    "versionNote": "0.5.3 is not announced until the owner signs and publishes the manifest."
   },
   "artifacts": [
     {
       "variant": "compact",
-      "fileName": "juno-0.5.1-rc.1-setup.exe",
-      "bytes": 261849280,
-      "sha256": "a4375a29888956be688adb1bc714a10d2f84b04bcb349676abca9b0ced3b09bf",
+      "fileName": "juno-0.5.3-rc.1-setup.exe",
+      "bytes": 156002840,
+      "sha256": "9a07b01b285526c71c4d8b4302830492a5ea5d09bb70b9691529fffea7b40d6e",
       "default": true,
-      "provenance": "Byte-identical copy of the qualified 0.5.1-rc.1 production compact installer.",
+      "provenance": "Production compact installer, build only.",
       "includes": [
         "unified companion-first workspace",
         "Companions and Recent Work",
@@ -63,13 +60,10 @@
     }
   ],
   "verification": {
-    "crossUserIsolation": "PASS — tokenless data reads/mutations 403 across two real Windows identities; authenticated reads 200; profile files denied",
-    "productionIdentityUpgrade": "PASS — v0.5.0-rc.1 → v0.5.1-rc.1; companions, conversations, Mission/Code history, provider settings, model selection and preferences preserved; second install idempotent",
-    "fastLane": "PASS — 10,298 passed, 109 skipped, 8 documented baseline/environment failures, zero regressions",
-    "securityLane": "PASS — 583 passed, 3 skipped, 6 documented environment failures; electron permission 54/54",
-    "installerIsolation": true,
-    "productionProfileUntouched": true,
+    "installedTestBuild": "PASS with stand-in providers; see the release known issues",
+    "updateRehearsal": "PASS on test builds 0.5.2-rc.7 to 0.5.3-rc.1 over a local feed with throwaway keys",
+    "productionInstallerRun": false,
     "signedFeedUnchanged": true
   },
-  "internalVersion": "0.5.1-rc.1"
+  "internalVersion": "0.5.3-rc.1"
 }

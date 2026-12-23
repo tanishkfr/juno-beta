@@ -1,6 +1,6 @@
-# Privacy — Juno v0.5.1 Beta
+# Privacy — Juno v0.5.3 Beta
 
-This page describes data handling for **Juno v0.5.1 Beta**, version `0.5.1-rc.1`. It is a plain
+This page describes data handling for **Juno v0.5.3 Beta**, version `0.5.3-rc.1`. It is a plain
 description of the beta implementation, not a legal privacy policy and not a substitute for your
 AI provider's terms.
 
@@ -20,10 +20,11 @@ These folders can contain private conversations, prompts, results, project paths
 Treat them as private data. The local server listens on loopback only; paired/remote flows are
 desktop-scoped for this beta.
 
-v0.5.1 fixes an isolation issue in v0.5.0: another Windows user on the same PC could reach some
-local Juno data under specific local conditions. v0.5.1 requires the desktop capability, or a
-paired session, for local data routes. Health and static identity routes remain public. Existing
-v0.5.0 installations remain exposed until upgraded.
+Since v0.5.1, local data routes require the desktop capability or a paired session, so another
+Windows account on the same PC cannot read them. Health and static identity routes remain public.
+
+While you were away keeps two small records on this PC: when you were last here and which chats
+you have already seen. Nothing about it leaves your computer.
 
 ## What leaves your computer
 
@@ -52,13 +53,14 @@ the destinations involved, not to the Juno owner.
 Juno may request this public JSON file over HTTPS:
 
 ```text
-https://tanishkfr.github.io/juno-update-feed/latest.juno.json
+https://tanishkfr.github.io/juno-update-feed/v2/beta/latest.juno.json
 ```
 
 The request asks for release metadata only. It does not send conversations, account identifiers
 or a Juno account identifier. GitHub Pages can see standard request information such as your IP
-address and user agent. For v0.5.1 the feed still describes `0.4.2-rc.3`; no v0.5.1 in-app
-announcement is expected.
+address and user agent. When a newer
+release is announced there, Juno downloads the installer from GitHub and installs it only when
+you choose Update & Restart. You can turn automatic checks off in Settings.
 
 ### Crash records and feedback
 
@@ -73,11 +75,11 @@ credential store (`credentials.bin`). The app reports whether a credential is co
 not display the value back. A copied profile is only usable by the same Windows user and machine
 credential context. Do not share your profile folder or paste keys into a report.
 
-v0.5.1 moves an OpenAI-compatible provider key that v0.5.0 kept in plaintext configuration into
+Since v0.5.1, Juno moves an OpenAI-compatible provider key that v0.5.0 kept in plaintext configuration into
 the encrypted credential store during upgrade.
 
 ## What Juno does not collect
 
-Juno v0.5.1 has no product telemetry, analytics endpoint, advertising identifier or automatic
+Juno v0.5.3 has no product telemetry, analytics endpoint, advertising identifier or automatic
 crash upload. It does not create a Juno account or require a cloud sign-in for the desktop app.
 This does not cover providers, websites or the OMP worker you choose to use.

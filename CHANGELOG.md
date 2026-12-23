@@ -1,5 +1,45 @@
 # Changelog
 
+## v0.5.3 Beta — 2026-12-23
+
+While you were away: Juno tells you what happened when you come back.
+
+### New
+
+- **While you were away.** When you come back, a short note lists what needs you, what did not finish and what finished. Each line opens the real chat, Code work or Mission.
+- **Edit and send again.** Change a message you sent; the earlier version is kept.
+- **Search inside every chat** from the main search, and open the message it found.
+- **Save a chat** as a Markdown file.
+- **Keyboard shortcuts** list (Ctrl+/).
+
+### Better
+
+- Settings is one window in plain words. Technical detail is behind Details.
+- Each companion starts with everyday suggestions that suit it.
+- The Mission form asks for your goal first.
+- One word everywhere: companion.
+
+### Fixed
+
+- An everyday message no longer opens the Mission form over the reply.
+- The sidebar button collapses the sidebar, and the narrow-window sidebar can be clicked.
+- Code notices a newly installed Code worker without a restart.
+- A failed update check shows when it ran.
+- A chat that did not finish says why and offers Try again.
+- An update that finished downloading before you closed Juno can now be installed.
+
+### Distribution
+
+- Windows 11 x64, unsigned installer.
+- SHA-256: `9A07B01B285526C71C4D8B4302830492A5EA5D09BB70B9691529FFFEA7B40D6E`.
+
+## v0.5.2 Beta — 2026-11-20
+
+- Signed in-app updates: Juno can download an update and installs it when you choose Update & Restart.
+- “Connected” means the provider was really reached.
+- Connections & tools in Settings; an Attention inbox; internal team rooms.
+- Code sessions and Missions survive restarts, and the Code worker is managed by Juno.
+
 ## v0.5.1 Beta — 2026-11-16
 
 A security and reliability maintenance release for the v0.5 public beta.

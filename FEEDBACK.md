@@ -1,8 +1,8 @@
-# Feedback and bug reports — Juno v0.5.1 Beta
+# Feedback and bug reports — Juno v0.5.3 Beta
 
-Version `0.5.1-rc.1` · Windows 11 x64 · Unsigned installer
+Version `0.5.3-rc.1` · Windows 11 x64 · Unsigned installer
 
-Juno v0.5.1 Beta is public but still a beta. Specific, reproducible reports are more useful than
+Juno v0.5.3 Beta is public but still a beta. Specific, reproducible reports are more useful than
 a score.
 
 **Support email:** `madebytanishk@gmail.com`
@@ -37,6 +37,6 @@ or private data.
 
 ## Upgrade reports
 
-If you are upgrading from v0.5.0, include the old and new versions, whether companions and
+If you are upgrading from an earlier version, include the old and new versions, whether companions and
 conversations remained visible, and whether your provider still shows as connected. Do not include
 conversation content unless it is necessary and safe to share.
