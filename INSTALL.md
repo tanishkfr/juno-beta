@@ -13,7 +13,7 @@ not match what you see, check [KNOWN_ISSUES.md](KNOWN_ISSUES.md) and the
 - **A supported provider account** for external models. Juno does not include model capacity,
   subscriptions or quota.
 - **Network access** for provider calls and optional runtime downloads.
-- **Disk space.** The installer is 156,003,607 bytes (148.8 MiB); the installed application and
+- **Disk space.** The installer is 156,002,466 bytes (148.8 MiB); the installed application and
   bundled runtimes need additional space.
 - **No administrator rights required.** The installer is per-user.
 - **OMP is required for Code execution.** Boreal, Ariadne and Codex are bundled; OMP is not.
@@ -24,7 +24,7 @@ One installer is published for this release:
 
 | File | Size |
 |---|---:|
-| `juno-0.5.3-rc.1-setup.exe` | 156,003,607 bytes |
+| `juno-0.5.3-rc.1-setup.exe` | 156,002,466 bytes |
 
 Download it and `SHA256SUMS.txt` from the official release:
 
@@ -42,7 +42,7 @@ Get-Content .\SHA256SUMS.txt
 Expected:
 
 ```text
-FE501641F96AE7BEDCF7DAAEE073E8775ADDBD1252809462823EE7CAE6667CA0  juno-0.5.3-rc.1-setup.exe
+83A5BD11028B6CED0B6F5907A64CD755F3615564F36D5AB4B834F2BE1770136C  juno-0.5.3-rc.1-setup.exe
 ```
 
 If the hash does not match, delete the file and download it again.

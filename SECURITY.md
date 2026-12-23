@@ -17,7 +17,7 @@ installer as signed, trusted by SmartScreen, or publisher-verified.
 
 | File | Bytes | SHA-256 |
 |---|---:|---|
-| `juno-0.5.3-rc.1-setup.exe` | 156,003,607 | `FE501641F96AE7BEDCF7DAAEE073E8775ADDBD1252809462823EE7CAE6667CA0` |
+| `juno-0.5.3-rc.1-setup.exe` | 156,002,466 | `83A5BD11028B6CED0B6F5907A64CD755F3615564F36D5AB4B834F2BE1770136C` |
 
 Verify:
 
