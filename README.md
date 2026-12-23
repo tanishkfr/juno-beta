@@ -47,7 +47,7 @@ v0.5.3 also includes what arrived in v0.5.2:
 
 | File | Size | SHA-256 |
 |---|---:|---|
-| `juno-0.5.3-rc.1-setup.exe` | 156,002,342 B | `8B46097B7BB6A582844A5E9C7880A84CFE28E25DB3D0C9183FE07BB59DE34EF3` |
+| `juno-0.5.3-rc.1-setup.exe` | 156,003,607 B | `FE501641F96AE7BEDCF7DAAEE073E8775ADDBD1252809462823EE7CAE6667CA0` |
 
 Also download `SHA256SUMS.txt` from the same release, then in PowerShell:
 
@@ -59,7 +59,7 @@ Get-Content .\SHA256SUMS.txt
 Expected:
 
 ```text
-8B46097B7BB6A582844A5E9C7880A84CFE28E25DB3D0C9183FE07BB59DE34EF3  juno-0.5.3-rc.1-setup.exe
+FE501641F96AE7BEDCF7DAAEE073E8775ADDBD1252809462823EE7CAE6667CA0  juno-0.5.3-rc.1-setup.exe
 ```
 
 The installer is **unsigned**. Windows may show Unknown Publisher or SmartScreen. Continue only
