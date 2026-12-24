@@ -1,6 +1,6 @@
 # Feedback and bug reports — Juno v0.5.5 Beta
 
-Version `0.5.5-rc.1` · Windows 11 x64 · Unsigned installer
+Version `0.5.5-rc.2` · Windows 11 x64 · Unsigned installer
 
 Juno v0.5.5 Beta is public but still a beta. Specific, reproducible reports are more useful than
 a score.
@@ -31,7 +31,7 @@ Do not post logs, keys, private documents or personal data.
 
 ## Security problems
 
-Do not open a public issue with exploit details. Follow [SECURITY.md](SECURITY.md) or email
+Do not open a public issue with exploit details. Follow [SECURITY.md](../../SECURITY.md) or email
 `madebytanishk@gmail.com` and mark the report security-sensitive. Never include live credentials
 or private data.
 

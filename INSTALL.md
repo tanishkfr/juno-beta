@@ -1,6 +1,6 @@
 # Installing Juno v0.5.5 Beta
 
-Version `0.5.5-rc.1` · Windows 11 x64 · Unsigned installer
+Version `0.5.5-rc.2` · Windows 11 x64 · Unsigned installer
 
 This guide covers installing, upgrading and uninstalling **Juno v0.5.5 Beta**. If something does
 not match what you see, check [KNOWN_ISSUES.md](KNOWN_ISSUES.md) and the
@@ -13,7 +13,7 @@ not match what you see, check [KNOWN_ISSUES.md](KNOWN_ISSUES.md) and the
 - **A supported provider account** for external models. Juno does not include model capacity,
   subscriptions or quota.
 - **Network access** for provider calls and optional runtime downloads.
-- **Disk space.** The installer is 154,367,500 bytes (147.2 MiB); the installed application and
+- **Disk space.** The installer is 154,282,619 bytes (147.1 MiB); the installed application and
   bundled runtimes need additional space.
 - **No administrator rights required.** The installer is per-user.
 - **OMP is required for Code execution.** Boreal, Ariadne and Codex are bundled; OMP is not.
@@ -24,26 +24,26 @@ One installer is published for this release:
 
 | File | Size |
 |---|---:|
-| `juno-0.5.5-rc.1-setup.exe` | 154,367,500 bytes |
+| `juno-0.5.5-rc.2-setup.exe` | 154,282,619 bytes |
 
 Download it and `SHA256SUMS.txt` from the official release:
 
-<https://github.com/tanishkfr/juno-beta/releases/tag/v0.5.5-rc.1>
+<https://github.com/tanishkfr/juno-beta/releases/tag/v0.5.5-rc.2>
 
 That release page is the only official source. Do not use third-party mirrors or repacks.
 
 ## Verify before running
 
 ```powershell
-Get-FileHash .\juno-0.5.5-rc.1-setup.exe -Algorithm SHA256
+Get-FileHash .\juno-0.5.5-rc.2-setup.exe -Algorithm SHA256
 Get-Content .\SHA256SUMS.txt
 ```
 
 Expected:
 
 ```text
-5BE7020D19877F8D9FD37476DE9041E5A84711C6F5BE636B1CDB96AA0CD7F0C2  juno-0.5.5-rc.1-setup.exe
-75412668B90BB8DCE52859919D0E101BB9980C062F79E8041A17D901AA551EE4  juno-0.5.5-rc.1-setup.exe.blockmap
+BDF02DEF1CEB19DDA623A14746524619FA777C456C6AC9D93FA2B585D53F835D  juno-0.5.5-rc.2-setup.exe
+45277D9663311844DB65B389C2883F89D20FDDA298D21A958D79BE71DC2F03F0  juno-0.5.5-rc.2-setup.exe.blockmap
 ```
 
 If the hash does not match, delete the file and download it again.
@@ -86,7 +86,7 @@ The checksum proves integrity, not who built the file.
 3. Provider accounts, subscriptions, quotas and network access are your responsibility.
 4. For ChatGPT-plan Codex, use the official Codex sign-in. Juno does not redirect it to a
    billable API key.
-5. The browser engine, Android platform tools, cloudflared and the Whisper model are optional
+5. The browser engine, Android platform tools and the Whisper model are optional
    downloads where applicable.
 6. Code execution additionally needs the external OMP runtime.
 

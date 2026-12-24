@@ -1,6 +1,6 @@
-# Security and integrity â€” Juno v0.5.5 Beta
+# Security and integrity — Juno v0.5.5 Beta
 
-Version `0.5.5-rc.1` Â· Windows 11 x64 Â· Unsigned Â· Manual updates
+Version `0.5.5-rc.2` · Windows 11 x64 · Unsigned · Manual updates
 
 ## Signing status
 
@@ -17,12 +17,12 @@ installer as signed, trusted by SmartScreen, or publisher-verified.
 
 | File | Bytes | SHA-256 |
 |---|---:|---|
-| `juno-0.5.5-rc.1-setup.exe` | 154,367,500 | `5BE7020D19877F8D9FD37476DE9041E5A84711C6F5BE636B1CDB96AA0CD7F0C2` |
+| `juno-0.5.5-rc.2-setup.exe` | 154,282,619 | `BDF02DEF1CEB19DDA623A14746524619FA777C456C6AC9D93FA2B585D53F835D` |
 
 Verify:
 
 ```powershell
-Get-FileHash .\juno-0.5.5-rc.1-setup.exe -Algorithm SHA256
+Get-FileHash .\juno-0.5.5-rc.2-setup.exe -Algorithm SHA256
 ```
 
 Download only from:
@@ -30,7 +30,7 @@ Download only from:
 <https://github.com/tanishkfr/juno-beta/releases>
 
 The release page is the only official source. Do not use third-party mirrors,
-repacks or â€œfixedâ€ installers.
+repacks or “fixed” installers.
 
 ## What the checksum proves
 
@@ -43,7 +43,7 @@ neither is a substitute for Authenticode.
 
 - Do not disable Microsoft Defender, SmartScreen, Smart App Control, antivirus,
   firewall or any other Windows security control.
-- If SmartScreen offers **More info â†’ Run anyway**, use it only after the checksum
+- If SmartScreen offers **More info → Run anyway**, use it only after the checksum
   matches.
 - If your organization blocks unsigned installers, stop. Do not attempt to bypass
   application control, WDAC, AppLocker or endpoint protection.
@@ -61,7 +61,7 @@ installer's size and SHA-256 must match the signed record.
   action and is not started by default.
 - Provider credentials are stored through the Windows credential store and are
   write-only through the product UI.
-- Optional browser, speech, Android and cloudflared assets are pinned by size and
+- Optional browser, speech and Android assets are pinned by size and
   SHA-256 and verified before use.
 - No API keys, OAuth tokens, private developer paths or `.env` files are packaged.
   The packaged tree is scanned for token shapes, private-key markers, development
@@ -86,12 +86,12 @@ Please report security problems privately. Do not open a public issue with explo
 details.
 
 1. **Email `madebytanishk@gmail.com`** with:
-   - the Juno version (`0.5.5-rc.1`) and Windows build;
+   - the Juno version (`0.5.5-rc.2`) and Windows build;
    - the affected area (installer, local server, permissions, provider handling,
      update metadata, Code/Mission boundary);
    - reproduction steps and impact;
    - whether the issue is already public.
-2. Alternatively use GitHubâ€™s private vulnerability reporting on this repository
+2. Alternatively use GitHub’s private vulnerability reporting on this repository
    if it is enabled for your account.
 3. **Never include** live API keys, tokens, cookies, credentials, personal data or
    private documents. Redact paths and screenshots.
@@ -100,5 +100,5 @@ What to expect: an acknowledgement when the report is reviewed, a request for a
 minimal reproduction if needed, and credit if you want it. This is a public beta
 with no guaranteed response time or bounty program.
 
-Please do not test against other peopleâ€™s data, and do not run destructive tests
+Please do not test against other people’s data, and do not run destructive tests
 on work you cannot lose.

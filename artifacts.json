@@ -2,20 +2,20 @@
   "schema": "juno-release-artifacts-1",
   "product": "Juno",
   "version": "0.5.5",
-  "buildCandidate": "0.5.5-rc.1",
+  "buildCandidate": "0.5.5-rc.2",
   "releaseTitle": "Juno v0.5.5 Beta — While you were away",
   "releaseType": "public-beta",
   "channel": "beta",
   "platform": "win32-x64",
   "supportedWindows": "Windows 11 x64",
   "releaseDate": "2026-12-24",
-  "sourceCommit": "5b3caf93be3978be38df734b73fc8229c72ee55e",
+  "sourceCommit": "422d3b62266b0d505276ac1d693d93cd9293f772",
   "sourceAvailability": "Private application source is not part of this distribution repository. Only public release documentation and metadata are published here.",
   "artifactProvenance": {
-    "qualifiedCandidate": "0.5.5-rc.1",
-    "qualifiedCompactArtifact": "release/juno-0.5.5-rc.1-setup.exe",
+    "qualifiedCandidate": "0.5.5-rc.2",
+    "qualifiedCompactArtifact": "release/juno-0.5.5-rc.2-setup.exe",
     "publicationMethod": "Upload the recorded production installer byte for byte.",
-    "verification": "Built from commit 5b3caf93. Release candidate, not published. See the release known issues for what was tested and what was not."
+    "verification": "Built from commit 422d3b62. Release candidate, not published. See the release known issues for what was tested and what was not."
   },
   "buildIdentity": "Juno",
   "appId": "com.agent.app",
@@ -33,9 +33,9 @@
   "artifacts": [
     {
       "variant": "compact",
-      "fileName": "juno-0.5.5-rc.1-setup.exe",
-      "bytes": 154367500,
-      "sha256": "5be7020d19877f8d9fd37476de9041e5a84711c6f5be636b1cdb96aa0cd7f0c2",
+      "fileName": "juno-0.5.5-rc.2-setup.exe",
+      "bytes": 154282619,
+      "sha256": "bdf02def1ceb19dda623a14746524619fa777c456c6ac9d93fa2b585d53f835d",
       "default": true,
       "provenance": "Production compact installer, build only.",
       "includes": [
@@ -49,13 +49,12 @@
         "model/provider integrations",
         "memory, routines and persistence",
         "local speech assets",
-        "optional browser, Android tools and cloudflared installers"
+        "optional browser and Android tools installers"
       ],
       "omits": [
         "the external OMP worker runtime (required for Code execution)",
         "bundled browser engine",
-        "Android platform tools",
-        "cloudflared"
+        "Android platform tools"
       ]
     }
   ],
@@ -65,5 +64,5 @@
     "productionInstallerRun": false,
     "signedFeedUnchanged": true
   },
-  "internalVersion": "0.5.5-rc.1"
+  "internalVersion": "0.5.5-rc.2"
 }

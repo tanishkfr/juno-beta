@@ -1,6 +1,6 @@
 # Privacy — Juno v0.5.5 Beta
 
-This page describes data handling for **Juno v0.5.5 Beta**, version `0.5.5-rc.1`. It is a plain
+This page describes data handling for **Juno v0.5.5 Beta**, version `0.5.5-rc.2`. It is a plain
 description of the beta implementation, not a legal privacy policy and not a substitute for your
 AI provider's terms.
 
