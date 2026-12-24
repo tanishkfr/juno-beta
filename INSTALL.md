@@ -1,8 +1,8 @@
-# Installing Juno v0.5.3 Beta
+# Installing Juno v0.5.5 Beta
 
-Version `0.5.3-rc.1` · Windows 11 x64 · Unsigned installer
+Version `0.5.5-rc.1` · Windows 11 x64 · Unsigned installer
 
-This guide covers installing, upgrading and uninstalling **Juno v0.5.3 Beta**. If something does
+This guide covers installing, upgrading and uninstalling **Juno v0.5.5 Beta**. If something does
 not match what you see, check [KNOWN_ISSUES.md](KNOWN_ISSUES.md) and the
 [releases page](https://github.com/tanishkfr/juno-beta/releases).
 
@@ -13,7 +13,7 @@ not match what you see, check [KNOWN_ISSUES.md](KNOWN_ISSUES.md) and the
 - **A supported provider account** for external models. Juno does not include model capacity,
   subscriptions or quota.
 - **Network access** for provider calls and optional runtime downloads.
-- **Disk space.** The installer is 156,002,466 bytes (148.8 MiB); the installed application and
+- **Disk space.** The installer is 154,367,500 bytes (147.2 MiB); the installed application and
   bundled runtimes need additional space.
 - **No administrator rights required.** The installer is per-user.
 - **OMP is required for Code execution.** Boreal, Ariadne and Codex are bundled; OMP is not.
@@ -24,25 +24,26 @@ One installer is published for this release:
 
 | File | Size |
 |---|---:|
-| `juno-0.5.3-rc.1-setup.exe` | 156,002,466 bytes |
+| `juno-0.5.5-rc.1-setup.exe` | 154,367,500 bytes |
 
 Download it and `SHA256SUMS.txt` from the official release:
 
-<https://github.com/tanishkfr/juno-beta/releases/tag/v0.5.3-rc.1>
+<https://github.com/tanishkfr/juno-beta/releases/tag/v0.5.5-rc.1>
 
 That release page is the only official source. Do not use third-party mirrors or repacks.
 
 ## Verify before running
 
 ```powershell
-Get-FileHash .\juno-0.5.3-rc.1-setup.exe -Algorithm SHA256
+Get-FileHash .\juno-0.5.5-rc.1-setup.exe -Algorithm SHA256
 Get-Content .\SHA256SUMS.txt
 ```
 
 Expected:
 
 ```text
-83A5BD11028B6CED0B6F5907A64CD755F3615564F36D5AB4B834F2BE1770136C  juno-0.5.3-rc.1-setup.exe
+5BE7020D19877F8D9FD37476DE9041E5A84711C6F5BE636B1CDB96AA0CD7F0C2  juno-0.5.5-rc.1-setup.exe
+75412668B90BB8DCE52859919D0E101BB9980C062F79E8041A17D901AA551EE4  juno-0.5.5-rc.1-setup.exe.blockmap
 ```
 
 If the hash does not match, delete the file and download it again.
@@ -71,9 +72,9 @@ The checksum proves integrity, not who built the file.
 
 ## Upgrade from v0.5.2 or earlier
 
-1. Keep a copy of your Juno workspace if you want a way back.
+1. Keep the previous installer and a copy of your Juno workspace if you want a way back.
 2. Close Juno.
-3. Verify the v0.5.3 checksum.
+3. Verify the v0.5.5 checksum.
 4. Run the installer. It installs in place and keeps your companions, conversations, settings,
    model choices and Code and Mission history.
 5. Reopen Juno and confirm your companions and conversations are there.
@@ -91,7 +92,9 @@ The checksum proves integrity, not who built the file.
 
 ## Updates
 
-Juno 0.5.2 and later can update themselves from a signed feed once a release is announced there: Juno downloads it and installs it when you choose **Update & Restart**. Juno 0.5.1 and older cannot; install 0.5.3 by hand once.
+Juno 0.5.2 and later can update themselves from a signed feed once a release is announced there: Juno downloads it and installs it when you choose **Update & Restart**. Juno 0.5.1 and older cannot; install 0.5.5 by hand once.
+
+Updating from 0.5.2 inside the app: if you closed Juno after the update downloaded and **Update & Restart** says it could not continue, download the installer from the release page and run it. Your data stays.
 
 ## Uninstall
 

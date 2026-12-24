@@ -32,13 +32,13 @@
       }
     },
     {
-      "releaseTag": "v0.5.3-rc.1",
+      "releaseTag": "v0.5.5-rc.1",
       "approved": false,
-      "issuesPath": "support/v0.5.3-rc.1/known-issues.json",
+      "issuesPath": "support/v0.5.5-rc.1/known-issues.json",
       "documents": {
-        "install": "support/v0.5.3-rc.1/INSTALL.md",
-        "privacy": "support/v0.5.3-rc.1/PRIVACY.md",
-        "feedback": "support/v0.5.3-rc.1/FEEDBACK.md"
+        "install": "support/v0.5.5-rc.1/INSTALL.md",
+        "privacy": "support/v0.5.5-rc.1/PRIVACY.md",
+        "feedback": "support/v0.5.5-rc.1/FEEDBACK.md"
       }
     }
   ]

@@ -1,6 +1,6 @@
-# Privacy — Juno v0.5.3 Beta
+# Privacy — Juno v0.5.5 Beta
 
-This page describes data handling for **Juno v0.5.3 Beta**, version `0.5.3-rc.1`. It is a plain
+This page describes data handling for **Juno v0.5.5 Beta**, version `0.5.5-rc.1`. It is a plain
 description of the beta implementation, not a legal privacy policy and not a substitute for your
 AI provider's terms.
 
@@ -80,6 +80,6 @@ the encrypted credential store during upgrade.
 
 ## What Juno does not collect
 
-Juno v0.5.3 has no product telemetry, analytics endpoint, advertising identifier or automatic
+Juno v0.5.5 has no product telemetry, analytics endpoint, advertising identifier or automatic
 crash upload. It does not create a Juno account or require a cloud sign-in for the desktop app.
 This does not cover providers, websites or the OMP worker you choose to use.

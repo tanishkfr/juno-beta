@@ -1,21 +1,21 @@
 {
   "schema": "juno-release-artifacts-1",
   "product": "Juno",
-  "version": "0.5.3",
-  "buildCandidate": "0.5.3-rc.1",
-  "releaseTitle": "Juno v0.5.3 Beta — While you were away",
+  "version": "0.5.5",
+  "buildCandidate": "0.5.5-rc.1",
+  "releaseTitle": "Juno v0.5.5 Beta — While you were away",
   "releaseType": "public-beta",
   "channel": "beta",
   "platform": "win32-x64",
   "supportedWindows": "Windows 11 x64",
-  "releaseDate": "2026-12-23",
-  "sourceCommit": "2fc6fe40ebed03799eef29067f785f5c685147e2",
+  "releaseDate": "2026-12-24",
+  "sourceCommit": "5b3caf93be3978be38df734b73fc8229c72ee55e",
   "sourceAvailability": "Private application source is not part of this distribution repository. Only public release documentation and metadata are published here.",
   "artifactProvenance": {
-    "qualifiedCandidate": "0.5.3-rc.1",
-    "qualifiedCompactArtifact": "release/juno-0.5.3-rc.1-setup.exe",
+    "qualifiedCandidate": "0.5.5-rc.1",
+    "qualifiedCompactArtifact": "release/juno-0.5.5-rc.1-setup.exe",
     "publicationMethod": "Upload the recorded production installer byte for byte.",
-    "verification": "Built from commit 2fc6fe40. Behaviour was checked on a Juno Test build one commit earlier, which differs only in two translated sentences; this production installer was built only, not installed or launched."
+    "verification": "Built from commit 5b3caf93. Release candidate, not published. See the release known issues for what was tested and what was not."
   },
   "buildIdentity": "Juno",
   "appId": "com.agent.app",
@@ -28,14 +28,14 @@
     "mode": "signed in-app update for 0.5.2 and later",
     "announcementFeed": "https://tanishkfr.github.io/juno-update-feed/v2/beta/latest.juno.json",
     "announcedVersion": "0.5.2-rc.1",
-    "versionNote": "0.5.3 is not announced until the owner signs and publishes the manifest."
+    "versionNote": "0.5.5 is not announced until the owner signs and publishes the manifest."
   },
   "artifacts": [
     {
       "variant": "compact",
-      "fileName": "juno-0.5.3-rc.1-setup.exe",
-      "bytes": 156002466,
-      "sha256": "83a5bd11028b6ced0b6f5907a64cd755f3615564f36d5ab4b834f2be1770136c",
+      "fileName": "juno-0.5.5-rc.1-setup.exe",
+      "bytes": 154367500,
+      "sha256": "5be7020d19877f8d9fd37476de9041e5a84711c6f5be636b1cdb96aa0cd7f0c2",
       "default": true,
       "provenance": "Production compact installer, build only.",
       "includes": [
@@ -60,10 +60,10 @@
     }
   ],
   "verification": {
-    "installedTestBuild": "PASS with stand-in providers; see the release known issues",
-    "updateRehearsal": "PASS on test builds 0.5.2-rc.7 to 0.5.3-rc.1 over a local feed with throwaway keys",
+    "installedTestBuild": "Not qualified against real AI providers; see the release known issues",
+    "updateRehearsal": "Rehearsed on this PC only, with test keys; an update from the real public feed was not tested",
     "productionInstallerRun": false,
     "signedFeedUnchanged": true
   },
-  "internalVersion": "0.5.3-rc.1"
+  "internalVersion": "0.5.5-rc.1"
 }

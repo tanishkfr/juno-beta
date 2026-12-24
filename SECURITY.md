@@ -1,6 +1,6 @@
-# Security and integrity â€” Juno v0.5.3 Beta
+# Security and integrity â€” Juno v0.5.5 Beta
 
-Version `0.5.3-rc.1` Â· Windows 11 x64 Â· Unsigned Â· Manual updates
+Version `0.5.5-rc.1` Â· Windows 11 x64 Â· Unsigned Â· Manual updates
 
 ## Signing status
 
@@ -17,12 +17,12 @@ installer as signed, trusted by SmartScreen, or publisher-verified.
 
 | File | Bytes | SHA-256 |
 |---|---:|---|
-| `juno-0.5.3-rc.1-setup.exe` | 156,002,466 | `83A5BD11028B6CED0B6F5907A64CD755F3615564F36D5AB4B834F2BE1770136C` |
+| `juno-0.5.5-rc.1-setup.exe` | 154,367,500 | `5BE7020D19877F8D9FD37476DE9041E5A84711C6F5BE636B1CDB96AA0CD7F0C2` |
 
 Verify:
 
 ```powershell
-Get-FileHash .\juno-0.5.3-rc.1-setup.exe -Algorithm SHA256
+Get-FileHash .\juno-0.5.5-rc.1-setup.exe -Algorithm SHA256
 ```
 
 Download only from:
@@ -51,7 +51,7 @@ neither is a substitute for Authenticode.
 
 ## Update behaviour
 
-Juno 0.5.2 and later can update themselves from a signed feed once a release is announced there: Juno downloads it and installs it when you choose **Update & Restart**. Juno 0.5.1 and older cannot; install 0.5.3 by hand once.
+Juno 0.5.2 and later can update themselves from a signed feed once a release is announced there: Juno downloads it and installs it when you choose **Update & Restart**. Juno 0.5.1 and older cannot; install 0.5.5 by hand once.
 The feed is verified with a public key built into the app before anything is downloaded, and the
 installer's size and SHA-256 must match the signed record.
 
@@ -86,7 +86,7 @@ Please report security problems privately. Do not open a public issue with explo
 details.
 
 1. **Email `madebytanishk@gmail.com`** with:
-   - the Juno version (`0.5.3-rc.1`) and Windows build;
+   - the Juno version (`0.5.5-rc.1`) and Windows build;
    - the affected area (installer, local server, permissions, provider handling,
      update metadata, Code/Mission boundary);
    - reproduction steps and impact;

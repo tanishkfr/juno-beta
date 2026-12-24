@@ -1,8 +1,8 @@
 # Changelog
 
-## v0.5.3 Beta — 2026-12-23
+## v0.5.5 Beta — 2026-12-24
 
-While you were away: Juno tells you what happened when you come back.
+While you were away: Juno tells you what happened when you come back, and now looks and reads the same on every screen.
 
 ### New
 
@@ -14,24 +14,30 @@ While you were away: Juno tells you what happened when you come back.
 
 ### Better
 
-- Settings is one window in plain words. Technical detail is behind Details.
+- One set of text sizes and one button style on every screen, with nothing important in tiny print.
+- Missions speak in plain, friendly words. Permission, cost and failure are still spelled out exactly.
+- Settings and the Computer screens are rebuilt to match the rest of Juno. Settings is one window in plain words, with technical detail behind Details, and Backups and Usage are part of it.
+- Juno is now English only. If you had picked another language it opens in English, and your chats, settings and keys stay as they were.
+- The Juno Cloud advert box is gone from Settings. The Cloud account page is still there.
+- Juno opens a little faster.
 - Each companion starts with everyday suggestions that suit it.
-- The Mission form asks for your goal first.
-- One word everywhere: companion.
+- The Mission form asks for your goal first. The rest is under More options.
+- One name everywhere: companion, and New chat.
 
 ### Fixed
 
-- An everyday message no longer opens the Mission form over the reply.
-- The sidebar button collapses the sidebar, and the narrow-window sidebar can be clicked.
+- An everyday message no longer opens the Mission form over the reply. A real software request gets a small suggestion you can dismiss.
+- The sidebar button collapses the sidebar, and the buttons in the narrow-window sidebar can be clicked.
 - Code notices a newly installed Code worker without a restart.
-- A failed update check shows when it ran.
+- A failed update check now shows when it ran.
 - A chat that did not finish says why and offers Try again.
 - An update that finished downloading before you closed Juno can now be installed.
+- Juno no longer offers to ask Council for a plan after a run has ended.
 
 ### Distribution
 
 - Windows 11 x64, unsigned installer.
-- SHA-256: `83A5BD11028B6CED0B6F5907A64CD755F3615564F36D5AB4B834F2BE1770136C`.
+- SHA-256: `5BE7020D19877F8D9FD37476DE9041E5A84711C6F5BE636B1CDB96AA0CD7F0C2`.
 
 ## v0.5.2 Beta — 2026-11-20
 

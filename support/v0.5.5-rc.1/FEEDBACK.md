@@ -1,8 +1,8 @@
-# Feedback and bug reports — Juno v0.5.3 Beta
+# Feedback and bug reports — Juno v0.5.5 Beta
 
-Version `0.5.3-rc.1` · Windows 11 x64 · Unsigned installer
+Version `0.5.5-rc.1` · Windows 11 x64 · Unsigned installer
 
-Juno v0.5.3 Beta is public but still a beta. Specific, reproducible reports are more useful than
+Juno v0.5.5 Beta is public but still a beta. Specific, reproducible reports are more useful than
 a score.
 
 **Support email:** `madebytanishk@gmail.com`
