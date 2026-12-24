@@ -5,7 +5,12 @@ description of the beta implementation, not a legal privacy policy and not a sub
 AI provider's terms.
 
 Juno is local-first, but not offline. It makes network requests when you use a provider, browser,
-research, Code, or the update check.
+research, Code, connected apps or an optional download, and to check for updates.
+
+Juno is built from another open-source project, OpenMausBot. Juno 0.5.5 no longer uses that
+project's online services: its connected-apps relay, its account sign-in, its remote-access tunnel
+and its analytics. The one thing still fetched from it is the browser engine download described
+below. If you used 0.5.2, see [the correction](#a-correction-for-juno-052).
 
 ## What stays on your computer
 
@@ -35,6 +40,35 @@ selected. That can include conversation history, selected files or excerpts, Cod
 content, tool results and system instructions. The provider handles that data under its own terms,
 retention policy and billing. Juno does not proxy provider traffic through an owner-operated
 service.
+
+A connected provider may also be contacted when Juno starts, for example to list its models. AI
+tools you install yourself, such as Claude Code or Codex, make their own requests under their own
+terms.
+
+### Connected apps
+
+Connected apps such as Gmail, Slack and GitHub work only with your own Composio key. With a key
+saved, Juno talks directly to [Composio](https://composio.dev): your sign-ins to those apps, and
+the requests and results when a companion uses them, are handled by Composio under its terms and
+your Composio account. Without a key none of this happens, and Juno tells you to add one.
+
+Opening the list of apps loads their icons from Google's icon service (`google.com`,
+`gstatic.com`), which can see which icons were asked for and your IP address. With a key, some
+icons come from Composio.
+
+### Optional downloads
+
+Optional tools are downloaded when you choose to install them. The **browser engine** comes from
+the GitHub releases of the original project
+([milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot/releases)) and is checked
+against a fixed fingerprint before it is used. The browser it drives, and other optional tools,
+come from their own publishers.
+
+### Phone and other devices
+
+Phone access works over your home network, or over [Tailscale](https://tailscale.com) if you use
+it. There is no sign-in and no relay run by Juno or the original project. Tailscale is a separate
+service with its own terms.
 
 ### Code and Missions
 
@@ -70,7 +104,7 @@ until you press Send. Diagnostics are optional and allowlisted. See [FEEDBACK.md
 
 ## Credentials
 
-Provider keys are stored in Juno's desktop data folder using the operating system's encrypted
+Provider keys and your Composio key are stored in Juno's desktop data folder using the operating system's encrypted
 credential store (`credentials.bin`). The app reports whether a credential is configured but does
 not display the value back. A copied profile is only usable by the same Windows user and machine
 credential context. Do not share your profile folder or paste keys into a report.
@@ -83,3 +117,23 @@ the encrypted credential store during upgrade.
 Juno v0.5.5 has no product telemetry, analytics endpoint, advertising identifier or automatic
 crash upload. It does not create a Juno account or require a cloud sign-in for the desktop app.
 This does not cover providers, websites or the OMP worker you choose to use.
+
+## A correction for Juno 0.5.2
+
+The published 0.5.2 still used services run by the project Juno is built from, and this page did
+not say so.
+
+- **Connected apps.** At startup the installed app registered itself with that project's
+  connected-apps relay. If you connected apps without your own Composio key, your app sign-ins,
+  and the requests and results when those apps were used, went through that relay.
+- **Account server.** At startup it contacted that project's account server
+  (`accounts.openmausbot.com`), even if you had never signed in. If you signed in to use your phone
+  away from home, it received your email address, computer name, system type, app version and an
+  installation ID, and your phone could reach your computer through a tunnel at an address run by
+  that project.
+- **Analytics.** The "Usage analytics" switch showed as on, but nothing was sent at startup.
+  Turning it off and on again started sending basic usage events, such as "app opened", to that
+  project's analytics account (PostHog) until you closed the app.
+
+Updating to 0.5.5 stops all of this. Sign-in tokens saved by 0.5.2 are left on your computer and
+are not used. Updating does not delete anything those services already received.
