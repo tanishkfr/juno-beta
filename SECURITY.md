@@ -1,6 +1,6 @@
 # Security and integrity — Juno v0.5.5 Beta
 
-Version `0.5.5-rc.2` · Windows 11 x64 · Unsigned · Manual updates
+Version `0.5.5-rc.2` · Windows 11 x64 · Unsigned · Signed in-app updates
 
 ## Signing status
 
@@ -70,7 +70,7 @@ installer's size and SHA-256 must match the signed record.
   metadata. The application source remains private.
 - Third-party licence and notice files ship in `resources/licenses/`, including
   the Apache-2.0 product licence, `NOTICE`, `THIRD-PARTY-NOTICES.md`,
-  Electron/Chromium notices, and the licences for the bundled browser, CUA driver,
+  Electron/Chromium notices, and the licences for the browser driver, CUA driver,
   Codex runtime, Boreal and speech components.
 
 ## Permission boundaries

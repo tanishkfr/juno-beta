@@ -1,16 +1,16 @@
 name: Bug report
-description: Report a reproducible problem in Juno v0.5 Beta
+description: Report a reproducible problem in Juno Beta
 title: "[Bug] "
 labels: ["bug", "beta"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for testing **Juno v0.5 Beta** (`0.5.0-rc.1`).
+        Thanks for testing **Juno Beta**.
 
         Before filing, check the [known issues](https://github.com/tanishkfr/juno-beta/blob/main/KNOWN_ISSUES.md).
-        The unsigned installer, manual updates, account-scoped ChatGPT models and the external OMP
-        requirement for Code are documented boundaries, not new bugs.
+        The unsigned installer, account-scoped ChatGPT models and the external OMP requirement for
+        Code are documented boundaries, not new bugs.
 
         **Security problems:** do not post exploit details here. See
         [SECURITY.md](https://github.com/tanishkfr/juno-beta/blob/main/SECURITY.md) or email
@@ -25,8 +25,8 @@ body:
     id: version
     attributes:
       label: Juno version
-      description: Settings → General, or the installer filename.
-      placeholder: "Juno v0.5 Beta · 0.5.0-rc.1"
+      description: Settings → Updates, or the installer filename.
+      placeholder: "0.5.5-rc.2"
     validations:
       required: true
   - type: input
