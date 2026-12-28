@@ -1,116 +1,89 @@
-# Juno v0.5.1 Beta — Security & Reliability
+# Juno v0.5.5 Beta — While you were away
 
-**Public beta · Windows 11 x64 · Version 0.5.1 · Unsigned installer · Manual updates**
+**Public beta · Windows 11 x64 · Version 0.5.5 · Unsigned installer**
 
-Juno v0.5.1 is a maintenance release for the v0.5 public beta. It keeps the product and provider
-routes from v0.5.0 and focuses on security, reliability and clearer setup.
+A new look, Code beside your chat, and a short note of what happened while you were away. Juno Cloud and usage analytics are gone; connected apps and phone access away from home now need your own setup.
 
-> The public release is titled **v0.5.1**. The installed application reports its internal build
-> version as **`0.5.1-rc.1`**. This is a beta, not a stable general-availability release.
+## Two things that need you
+
+- Connected apps such as Gmail and GitHub now need your own Composio key. The shared service they used before is gone. Add the key in Settings, Advanced, Keys & computer control.
+- Using Juno from your phone away from home now needs Tailscale. Pairing over home Wi-Fi works as before.
+
+## New
+
+- **A new look.** Each companion has its own city along the top of the chat, with one message box and a simpler sidebar. A companion you make can have a city too.
+- **Code beside your chat.** A chat and the Code work started from it read as one conversation, and the side panel shows changes and checks first.
+- **A new Mission screen.** Your goal first, then what it may use, which approvals are still separate and what it costs.
+- **While you were away.** When you come back, a short note lists what needs you, what did not finish and what finished. Each line opens the real chat, Code work or Mission.
+- **Edit and send again.** Change a message you sent; the earlier version is kept.
+- **Search inside every chat** from the main search, and open the message it found.
+- **Save a chat** as a Markdown file.
+- **Keyboard shortcuts** list (Ctrl+/).
+
+## Removed
+
+- Juno Cloud is gone: no sign-in, no Move to Cloud and no lending this computer. If you had signed in, Juno no longer contacts that account, lending stays off and nothing you saved is deleted. My Cloud, if it is in your list under Servers, stays there, and Juno now starts on this computer instead of opening it.
+- Usage analytics is gone, including its switch in Settings.
+- Juno is now English only. If you had picked another language it opens in English, and your chats, settings and keys stay as they were.
+
+## Better
+
+- Settings and the Computer screens are rebuilt to match the rest of Juno, with one set of text sizes and one button style.
+- Missions speak in plain, friendly words. Permission, cost and failure are still spelled out exactly.
+- Juno opens faster.
+- Each companion starts with everyday suggestions that suit it.
+- One name everywhere: companion, and New chat.
+
+## Fixed
+
+- An everyday message no longer opens the Mission form over the reply. A real software request gets a small suggestion you can dismiss.
+- The sidebar button collapses the sidebar, and the buttons in the narrow-window sidebar can be clicked.
+- Code notices a newly installed Code worker without a restart.
+- A failed update check now shows when it ran.
+- A chat that did not finish says why and offers Try again.
+- An update that finished downloading before you closed Juno can now be installed.
+- Juno no longer offers to ask Council for a plan after a run has ended.
+
+
+## Also new since v0.5.1 (from v0.5.2)
+
+- Signed in-app updates: Juno can download an update and installs it when you choose Update & Restart.
+- “Connected” means the provider was really reached.
+- Connections & tools in Settings; an Attention inbox; internal team rooms.
+- Code sessions and Missions survive restarts, and the Code worker is managed by Juno.
 
 ## Download
 
 | File | Size |
 |---|---:|
-| `juno-0.5.1-rc.1-setup.exe` | 261,849,280 bytes (249.7 MiB) |
+| `juno-0.5.5-rc.2-setup.exe` | 154,282,619 bytes (147.1 MiB) |
 
-Download the installer and `SHA256SUMS.txt` from:
-
-https://github.com/tanishkfr/juno-beta/releases/tag/v0.5.1-rc.1
-
-That release page is the only official source. Do not use third-party mirrors or repacks.
+https://github.com/tanishkfr/juno-beta/releases/tag/v0.5.5-rc.2
 
 ## Verify before installing
 
 ```powershell
-Get-FileHash .\juno-0.5.1-rc.1-setup.exe -Algorithm SHA256
+Get-FileHash .\juno-0.5.5-rc.2-setup.exe -Algorithm SHA256
 Get-Content .\SHA256SUMS.txt
 ```
 
 Expected:
 
 ```text
-A4375A29888956BE688ADB1BC714A10D2F84B04BCB349676ABCA9B0CED3B09BF  juno-0.5.1-rc.1-setup.exe
+BDF02DEF1CEB19DDA623A14746524619FA777C456C6AC9D93FA2B585D53F835D  juno-0.5.5-rc.2-setup.exe
+45277D9663311844DB65B389C2883F89D20FDDA298D21A958D79BE71DC2F03F0  juno-0.5.5-rc.2-setup.exe.blockmap
 ```
 
-The installer is **unsigned**. Windows may show Unknown Publisher or SmartScreen. Continue only
-after the SHA-256 matches. Do not disable Windows security protections.
+## Updates
 
-## Security
+Juno 0.5.2 and later can update themselves from a signed feed once a release is announced there: Juno downloads it and installs it when you choose **Update & Restart**. Juno 0.5.1 and older cannot; install 0.5.5 by hand once.
 
-- **Local data is isolated between Windows accounts.** v0.5.0 could expose some local Juno data
-  to another Windows user on the same PC under specific local conditions. v0.5.1 requires the
-  desktop capability, or a paired session, for data routes. Health and static identity routes
-  remain public.
-- **Existing v0.5.0 beta users should upgrade.** The fix protects the installed app; the older
-  build remains exposed until it is replaced.
-- **Port conflicts fall back cleanly.** Juno checks a loopback port before starting its server
-  and uses the next port instead of failing with an address-in-use error.
+## Upgrading
 
-## Reliability
+Updating from 0.5.2 inside the app: if you closed Juno after the update downloaded and **Update & Restart** says it could not continue, download the installer from the release page and run it. Your data stays.
 
-- **OpenCode works after a managed install.** Juno installs the 2.x `@opencode/cli` package,
-  discovers models without restarting, and explains when a free catalogue is outside the managed
-  Bot chain.
-- **Provider cards remain available.** Configured providers no longer disappear while the
-  optional catalogue is loading, and the list survives restart.
-- **ChatGPT state and model selection are clearer.** A single eligible model saves correctly,
-  a valid connection is not shown as signed out after restart, and quota prose is reported as a
-  usage limit rather than an authentication failure.
-- **Reasoning alone is not an answer.** A provider that ends with reasoning and no answer text
-  now reports a failed turn.
-- **Stale conversations recover safely.** A remembered thread that no longer exists no longer
-  strands the workspace; Juno returns to the companion's valid conversation and keeps the stored
-  transcript.
-- **Conversation and model state persist after restart.**
-
-## Usability
-
-- Onboarding now explains when a provider is required, what can be skipped, and what remains
-  usable without one.
-- Missing runtimes and unconnected providers read as setup states, not red failures.
-- Coding and Computer control status reflect the actual runtime and capability state.
-- Companion selection uses a radio group with arrow-key navigation.
-- Settings navigation, provider rows and selected states are clearer; the right-side workspace
-  panel slides in Bot and Code modes and sits closer to the conversation.
-- The Code panel's first tool tab has breathing room from its rounded frame.
-
-## Requirements and disclosures
-
-- **Windows 11 x64** is the qualified platform. Windows 10, Windows on ARM64, 32-bit Windows,
-  macOS and Linux are not qualified for this beta.
-- **A provider account is required for model access.** Provider accounts, subscriptions, network
-  access and quota are your responsibility. Juno does not include model capacity.
-- **Code work needs the external OMP runtime.** Juno bundles its Code coordinator (Boreal), the
-  Ariadne verifier and the Codex runtime, but not OMP.
-- **Updates are manual.** Juno does not download or run installers for you. The signed update
-  announcement feed still describes the previous beta (0.4.2-rc.3); check this release page and
-  the website for newer builds.
-- **No in-app v0.5.1 announcement is expected** because the production update-signing key is not
-  available for this release.
-- **Optional downloads:** the browser engine, Android platform tools, cloudflared and the Whisper
-  model are installed on request where applicable.
-- **Unsigned installer:** no Authenticode publisher identity and no SmartScreen reputation.
-  SHA-256 proves integrity, not who built the file.
+Windows x64. Juno 0.5.2 upgrades in place. Keep the previous installer and a backup in case you need to roll back.
 
 ## Known issues
 
-See [KNOWN_ISSUES.md](KNOWN_ISSUES.md) and the versioned registry at
-[support/v0.5.1-rc.1/known-issues.json](support/v0.5.1-rc.1/known-issues.json).
-
-Notable limitations: provider quota and availability are external; a clean Windows 11 VM run
-was not part of this qualification; the installer is unsigned; v0.5.1 is manual-update only;
-historical conversations without a durable companion association may need backup recovery.
-
-## Upgrade from v0.5.0
-
-1. Keep a copy of your existing Juno workspace if you want a rollback path.
-2. Close Juno.
-3. Verify the v0.5.1 SHA-256.
-4. Run the installer. It installs in place, per user, and preserves companions, conversations,
-   provider settings, model selections, Mission/Code history and preferences.
-5. Reopen Juno and confirm your companions and conversations are present.
-6. Review the security note and upgrade any other Windows account that runs v0.5.0.
-
-There is no in-place downgrade. Restore a pre-upgrade backup into a fresh profile if you need to
-return to an older build.
+See [KNOWN_ISSUES.md](KNOWN_ISSUES.md).

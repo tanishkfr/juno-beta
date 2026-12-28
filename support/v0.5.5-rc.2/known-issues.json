@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "releaseTag": "v0.5.5-rc.2",
+  "issues": [
+    {
+      "id": "unsigned-installer",
+      "title": "The Windows installer is not signed",
+      "description": "The Windows installer is not signed. Windows may show \"Unknown Publisher\" or a SmartScreen warning.",
+      "affectedVersions": [
+        "0.5.5-rc.2"
+      ],
+      "status": "limitation"
+    },
+    {
+      "id": "update-after-restart-0-5-2",
+      "title": "Updating from 0.5.2 inside the app has one trap",
+      "description": "If you closed Juno after the update downloaded, Update & Restart can say \"The update could not continue\", and Try again does not help. 0.5.5 fixes this for later updates.",
+      "affectedVersions": [
+        "0.5.5-rc.2"
+      ],
+      "status": "limitation",
+      "workaround": "Download the installer from the release page and run it. Your data stays."
+    },
+    {
+      "id": "own-setup-needed",
+      "title": "Connected apps and phone access need your own setup",
+      "description": "Connected apps need your own Composio key, and phone access away from home needs Tailscale.",
+      "affectedVersions": [
+        "0.5.5-rc.2"
+      ],
+      "status": "limitation"
+    },
+    {
+      "id": "keep-backup-and-installer",
+      "title": "Keep the previous installer and a backup",
+      "description": "Keep the previous installer and a backup in case you need to roll back.",
+      "affectedVersions": [
+        "0.5.5-rc.2"
+      ],
+      "status": "limitation"
+    },
+    {
+      "id": "away-note-scope",
+      "title": "While you were away has limits",
+      "description": "While you were away covers chats, Code work and Missions since you were last here. Routines have no page of their own.",
+      "affectedVersions": [
+        "0.5.5-rc.2"
+      ],
+      "status": "limitation"
+    },
+    {
+      "id": "unapplied-changes-lost-on-quit",
+      "title": "Unapplied Code changes are lost from view when Juno quits",
+      "description": "If you quit Juno or restart the PC before applying changes Code made, they show as Interrupted next time and the Apply to project button is gone. Your project is not changed.",
+      "affectedVersions": [
+        "0.5.5-rc.2"
+      ],
+      "status": "open",
+      "workaround": "Apply or discard the changes before you quit, or ask Code to make the change again."
+    },
+    {
+      "id": "no-drag-or-paste-files",
+      "title": "Files cannot be dragged or pasted into the message box",
+      "description": "You cannot drag or paste a file into the message box.",
+      "affectedVersions": [
+        "0.5.5-rc.2"
+      ],
+      "status": "limitation",
+      "workaround": "Use the + button."
+    },
+    {
+      "id": "app-icons-from-google",
+      "title": "Connected app icons come from Google",
+      "description": "The icons on the connected apps screen are fetched from Google when you open it.",
+      "affectedVersions": [
+        "0.5.5-rc.2"
+      ],
+      "status": "limitation"
+    },
+    {
+      "id": "provider-access",
+      "title": "AI providers need your own account, network access and quota",
+      "description": "AI providers need your own account, network access and quota.",
+      "affectedVersions": [
+        "0.5.5-rc.2"
+      ],
+      "status": "limitation"
+    },
+    {
+      "id": "live-runs-not-qualified",
+      "title": "Code, Missions and Council were not tested with a real AI provider",
+      "description": "Code, Mission and Council runs used test stand-ins or were not run. A real AI provider was tried in chat only.",
+      "affectedVersions": [
+        "0.5.5-rc.2"
+      ],
+      "status": "limitation"
+    },
+    {
+      "id": "own-services-not-tested",
+      "title": "A real Composio key and Tailscale from another network were not tested",
+      "description": "A real Composio key, and Tailscale from another network, were not tested.",
+      "affectedVersions": [
+        "0.5.5-rc.2"
+      ],
+      "status": "limitation"
+    },
+    {
+      "id": "computer-input-not-exercised",
+      "title": "Computer input was not tested",
+      "description": "Computer input (letting a companion use the mouse and keyboard) was not tested.",
+      "affectedVersions": [
+        "0.5.5-rc.2"
+      ],
+      "status": "limitation"
+    },
+    {
+      "id": "dictation-not-tested",
+      "title": "Dictation was not tested",
+      "description": "Dictation was not tested.",
+      "affectedVersions": [
+        "0.5.5-rc.2"
+      ],
+      "status": "limitation"
+    },
+    {
+      "id": "update-rehearsal-scope",
+      "title": "An update from the real public feed was not tested",
+      "description": "The update was rehearsed on this PC only, with test keys.",
+      "affectedVersions": [
+        "0.5.5-rc.2"
+      ],
+      "status": "limitation"
+    },
+    {
+      "id": "clean-vm-not-run",
+      "title": "A clean or second PC, and Windows 10, were not tested",
+      "description": "A clean or second PC and Windows 10 were not tested.",
+      "affectedVersions": [
+        "0.5.5-rc.2"
+      ],
+      "status": "limitation"
+    },
+    {
+      "id": "accessibility-walkthrough-partial",
+      "title": "Screen readers and other assistive technology were not tested",
+      "description": "Screen readers and other assistive technology were not tested.",
+      "affectedVersions": [
+        "0.5.5-rc.2"
+      ],
+      "status": "limitation"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Download Juno v0.5 Beta
-    url: https://github.com/tanishkfr/juno-beta/releases/tag/v0.5.0-rc.1
+  - name: Download Juno Beta
+    url: https://github.com/tanishkfr/juno-beta/releases
     about: Read the release notes, verify the SHA-256, and download the installer.
   - name: Install, upgrade and troubleshooting guide
     url: https://github.com/tanishkfr/juno-beta/blob/main/INSTALL.md

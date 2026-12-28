@@ -6,14 +6,13 @@ body:
   - type: markdown
     attributes:
       value: |
-        Juno v0.5 Beta is a bounded public Beta. Feature requests are welcome, but they may be
-        deferred until after Beta stabilization. Please describe the user problem, not only the UI
-        you want.
+        Juno is a bounded public Beta. Feature requests are welcome, but they may be deferred
+        until after Beta stabilization. Please describe the user problem, not only the UI you want.
   - type: input
     id: version
     attributes:
       label: Juno version
-      placeholder: "Juno v0.5 Beta · 0.5.0-rc.1"
+      placeholder: "0.5.5-rc.2"
     validations:
       required: true
   - type: textarea

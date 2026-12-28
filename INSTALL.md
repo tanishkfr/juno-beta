@@ -1,8 +1,8 @@
-# Installing Juno v0.5.1 Beta
+# Installing Juno v0.5.5 Beta
 
-Version `0.5.1-rc.1` · Windows 11 x64 · Unsigned installer · Manual updates
+Version `0.5.5-rc.2` · Windows 11 x64 · Unsigned installer
 
-This guide covers installing, upgrading and uninstalling **Juno v0.5.1 Beta**. If something does
+This guide covers installing, upgrading and uninstalling **Juno v0.5.5 Beta**. If something does
 not match what you see, check [KNOWN_ISSUES.md](KNOWN_ISSUES.md) and the
 [releases page](https://github.com/tanishkfr/juno-beta/releases).
 
@@ -13,7 +13,7 @@ not match what you see, check [KNOWN_ISSUES.md](KNOWN_ISSUES.md) and the
 - **A supported provider account** for external models. Juno does not include model capacity,
   subscriptions or quota.
 - **Network access** for provider calls and optional runtime downloads.
-- **Disk space.** The installer is 261,849,280 bytes (249.7 MiB); the installed application and
+- **Disk space.** The installer is 154,282,619 bytes (147.1 MiB); the installed application and
   bundled runtimes need additional space.
 - **No administrator rights required.** The installer is per-user.
 - **OMP is required for Code execution.** Boreal, Ariadne and Codex are bundled; OMP is not.
@@ -24,25 +24,26 @@ One installer is published for this release:
 
 | File | Size |
 |---|---:|
-| `juno-0.5.1-rc.1-setup.exe` | 261,849,280 bytes |
+| `juno-0.5.5-rc.2-setup.exe` | 154,282,619 bytes |
 
 Download it and `SHA256SUMS.txt` from the official release:
 
-<https://github.com/tanishkfr/juno-beta/releases/tag/v0.5.1-rc.1>
+<https://github.com/tanishkfr/juno-beta/releases/tag/v0.5.5-rc.2>
 
 That release page is the only official source. Do not use third-party mirrors or repacks.
 
 ## Verify before running
 
 ```powershell
-Get-FileHash .\juno-0.5.1-rc.1-setup.exe -Algorithm SHA256
+Get-FileHash .\juno-0.5.5-rc.2-setup.exe -Algorithm SHA256
 Get-Content .\SHA256SUMS.txt
 ```
 
 Expected:
 
 ```text
-A4375A29888956BE688ADB1BC714A10D2F84B04BCB349676ABCA9B0CED3B09BF  juno-0.5.1-rc.1-setup.exe
+BDF02DEF1CEB19DDA623A14746524619FA777C456C6AC9D93FA2B585D53F835D  juno-0.5.5-rc.2-setup.exe
+45277D9663311844DB65B389C2883F89D20FDDA298D21A958D79BE71DC2F03F0  juno-0.5.5-rc.2-setup.exe.blockmap
 ```
 
 If the hash does not match, delete the file and download it again.
@@ -69,35 +70,31 @@ The checksum proves integrity, not who built the file.
 4. It does not launch Juno automatically.
 5. Open Juno from the Start menu.
 
-## Upgrade from v0.5.0
+## Upgrade from v0.5.2 or earlier
 
-1. Keep a copy of your Juno workspace if you want a rollback path.
+1. Keep the previous installer and a copy of your Juno workspace if you want a way back.
 2. Close Juno.
-3. Verify the v0.5.1 checksum.
-4. Run the installer. It installs in place and preserves companions, conversations, provider
-   settings, model selections, Mission/Code history and preferences.
-5. Reopen Juno and confirm your companions and conversations are present.
-6. Upgrade every Windows account that runs v0.5.0; the security fix protects the installed app.
-
-There is no in-place downgrade. Restore a pre-upgrade backup into a fresh profile if you need to
-return to an older build.
+3. Verify the v0.5.5 checksum.
+4. Run the installer. It installs in place and keeps your companions, conversations, settings,
+   model choices and Code and Mission history.
+5. Reopen Juno and confirm your companions and conversations are there.
 
 ## First run and providers
 
 1. Complete onboarding: profile, starting companion, optional capabilities.
-2. Connect at least one provider in **Settings → Providers**.
+2. Connect at least one provider in **Settings → AI providers**.
 3. Provider accounts, subscriptions, quotas and network access are your responsibility.
 4. For ChatGPT-plan Codex, use the official Codex sign-in. Juno does not redirect it to a
    billable API key.
-5. The browser engine, Android platform tools, cloudflared and the Whisper model are optional
+5. The browser engine, Android platform tools and the Whisper model are optional
    downloads where applicable.
 6. Code execution additionally needs the external OMP runtime.
 
 ## Updates
 
-Updates are **manual**. Juno does not download or install an update automatically. The signed
-update announcement feed still describes `0.4.2-rc.3`; v0.5.1 is not announced in-app. Check the
-release page and `https://juno.tanishk.me` for newer builds.
+Juno 0.5.2 and later can update themselves from a signed feed once a release is announced there: Juno downloads it and installs it when you choose **Update & Restart**. Juno 0.5.1 and older cannot; install 0.5.5 by hand once.
+
+Updating from 0.5.2 inside the app: if you closed Juno after the update downloaded and **Update & Restart** says it could not continue, download the installer from the release page and run it. Your data stays.
 
 ## Uninstall
 

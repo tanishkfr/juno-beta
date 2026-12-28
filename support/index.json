@@ -30,6 +30,16 @@
         "privacy": "support/v0.5.1-rc.1/PRIVACY.md",
         "feedback": "support/v0.5.1-rc.1/FEEDBACK.md"
       }
+    },
+    {
+      "releaseTag": "v0.5.5-rc.2",
+      "approved": true,
+      "issuesPath": "support/v0.5.5-rc.2/known-issues.json",
+      "documents": {
+        "install": "support/v0.5.5-rc.2/INSTALL.md",
+        "privacy": "support/v0.5.5-rc.2/PRIVACY.md",
+        "feedback": "support/v0.5.5-rc.2/FEEDBACK.md"
+      }
     }
   ]
 }

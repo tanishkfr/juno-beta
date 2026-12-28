@@ -1,21 +1,21 @@
 {
   "schema": "juno-release-artifacts-1",
   "product": "Juno",
-  "version": "0.5.1",
-  "buildCandidate": "0.5.1-rc.1",
-  "releaseTitle": "Juno v0.5.1 Beta — Security & Reliability",
+  "version": "0.5.5",
+  "buildCandidate": "0.5.5-rc.2",
+  "releaseTitle": "Juno v0.5.5 Beta — While you were away",
   "releaseType": "public-beta",
   "channel": "beta",
   "platform": "win32-x64",
   "supportedWindows": "Windows 11 x64",
-  "releaseDate": "2026-11-16",
-  "sourceCommit": "f91f2ebd1a6f82de4a8b96ebf89c29ff16fa017d",
+  "releaseDate": "2026-12-28",
+  "sourceCommit": "422d3b62266b0d505276ac1d693d93cd9293f772",
   "sourceAvailability": "Private application source is not part of this distribution repository. Only public release documentation and metadata are published here.",
   "artifactProvenance": {
-    "qualifiedCandidate": "0.5.1-rc.1",
-    "qualifiedCompactArtifact": "release/juno-0.5.1-rc.1-setup.exe",
-    "publicationMethod": "Byte-identical copy of the qualified production installer, uploaded without modifying its contents.",
-    "verification": "The qualified installer was built from frozen source f91f2ebd, embedded sourceCommit f91f2ebd and appId com.agent.app, installed on the test identity, and upgraded in place over a genuine v0.5.0-rc.1 profile in an isolated standard Windows user."
+    "qualifiedCandidate": "0.5.5-rc.2",
+    "qualifiedCompactArtifact": "release/juno-0.5.5-rc.2-setup.exe",
+    "publicationMethod": "Upload the recorded production installer byte for byte.",
+    "verification": "Built from commit 422d3b62. Published byte for byte and downloaded back to check its SHA-256. See the release known issues for what was tested and what was not."
   },
   "buildIdentity": "Juno",
   "appId": "com.agent.app",
@@ -25,22 +25,18 @@
     "smartScreenReputation": false
   },
   "updates": {
-    "mode": "manual",
-    "electronUpdater": "inert (app-update.yml uses updates.invalid)",
-    "announcementFeed": "https://tanishkfr.github.io/juno-update-feed/latest.juno.json",
-    "signedMetadata": "Ed25519-signed announcement only; never downloads or executes an installer",
-    "signedAutomaticInstallerUpgrade": "not qualified",
-    "announcedVersion": "0.4.2-rc.3",
-    "versionNote": "The production signing key is unavailable on the build host. The signed feed remains unchanged at 0.4.2-rc.3. v0.5.1 is a manual GitHub/website download and no in-app announcement is expected."
+    "mode": "signed in-app update for 0.5.2 and later",
+    "announcementFeed": "https://tanishkfr.github.io/juno-update-feed/v2/beta/latest.juno.json",
+    "versionNote": "The announcement feed above records which version is offered inside the app."
   },
   "artifacts": [
     {
       "variant": "compact",
-      "fileName": "juno-0.5.1-rc.1-setup.exe",
-      "bytes": 261849280,
-      "sha256": "a4375a29888956be688adb1bc714a10d2f84b04bcb349676abca9b0ced3b09bf",
+      "fileName": "juno-0.5.5-rc.2-setup.exe",
+      "bytes": 154282619,
+      "sha256": "bdf02def1ceb19dda623a14746524619fa777c456c6ac9d93fa2b585d53f835d",
       "default": true,
-      "provenance": "Byte-identical copy of the qualified 0.5.1-rc.1 production compact installer.",
+      "provenance": "Production compact installer. Installed and tried by the owner in a separate Windows account on the build PC.",
       "includes": [
         "unified companion-first workspace",
         "Companions and Recent Work",
@@ -52,24 +48,19 @@
         "model/provider integrations",
         "memory, routines and persistence",
         "local speech assets",
-        "optional browser, Android tools and cloudflared installers"
+        "optional browser and Android tools installers"
       ],
       "omits": [
         "the external OMP worker runtime (required for Code execution)",
         "bundled browser engine",
-        "Android platform tools",
-        "cloudflared"
+        "Android platform tools"
       ]
     }
   ],
   "verification": {
-    "crossUserIsolation": "PASS — tokenless data reads/mutations 403 across two real Windows identities; authenticated reads 200; profile files denied",
-    "productionIdentityUpgrade": "PASS — v0.5.0-rc.1 → v0.5.1-rc.1; companions, conversations, Mission/Code history, provider settings, model selection and preferences preserved; second install idempotent",
-    "fastLane": "PASS — 10,298 passed, 109 skipped, 8 documented baseline/environment failures, zero regressions",
-    "securityLane": "PASS — 583 passed, 3 skipped, 6 documented environment failures; electron permission 54/54",
-    "installerIsolation": true,
-    "productionProfileUntouched": true,
-    "signedFeedUnchanged": true
+    "installedTestBuild": "Code, Mission and Council not qualified against real AI providers; see the release known issues",
+    "updateRehearsal": "Rehearsed on this PC only, with test keys; an update from the real public feed was not tested",
+    "productionInstallerRun": true
   },
-  "internalVersion": "0.5.1-rc.1"
+  "internalVersion": "0.5.5-rc.2"
 }

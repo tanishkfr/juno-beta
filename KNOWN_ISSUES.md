@@ -1,74 +1,33 @@
-# Known issues and limitations — Juno v0.5.1 Beta
+# Known issues and limitations — Juno v0.5.5 Beta
 
-Release `0.5.1-rc.1` · 2026-11-16 · Windows 11 x64 · Unsigned · Manual updates
+Release `0.5.5-rc.2` · 2026-12-28 · Windows 11 x64 · Unsigned
 
-This page lists the public limitations for **Juno v0.5.1 Beta**. The same records are published
-as structured data at
-[`support/v0.5.1-rc.1/known-issues.json`](support/v0.5.1-rc.1/known-issues.json), so the website
-and this page cannot disagree. Older releases keep their own documentation:
-[v0.5.0](support/v0.5.0-rc.1/known-issues.json) and
-[v0.4.2](support/v0.4.2/KNOWN_ISSUES.md).
+The same records are published as structured data at
+[`support/v0.5.5-rc.2/known-issues.json`](support/v0.5.5-rc.2/known-issues.json). Older releases keep their own:
+[v0.5.1](support/v0.5.1-rc.1/known-issues.json), [v0.5.0](support/v0.5.0-rc.1/known-issues.json),
+[v0.4.2](support/v0.4.2/KNOWN_ISSUES.md). See [SECURITY.md](SECURITY.md) for security reports.
 
-A listed limitation is a known boundary, not a promise that the area is finished. Nothing here is
-a security advisory; see [SECURITY.md](SECURITY.md) for responsible disclosure.
+## Before you install
 
-## Security
+1. **`unsigned-installer`**: The Windows installer is not signed. Windows may show "Unknown Publisher" or a SmartScreen warning.
+2. **`update-after-restart-0-5-2`**: Updating from 0.5.2 inside the app has one trap. If you closed Juno after the update downloaded, Update & Restart can say "The update could not continue", and Try again does not help. Download the installer from the release page and run it. Your data stays. 0.5.5 fixes this for later updates.
+3. **`own-setup-needed`**: Connected apps need your own Composio key, and phone access away from home needs Tailscale.
+4. **`keep-backup-and-installer`**: Keep the previous installer and a backup in case you need to roll back.
 
-### `cross-user-loopback-reads` — local data isolation between Windows accounts (resolved)
+## In the app
 
-- **Affected:** `0.5.0-rc.1`
-- **Fixed in:** `0.5.1-rc.1`
-- **What changed:** earlier v0.5 builds could expose some local Juno data to another Windows user
-  on the same PC under specific local conditions. v0.5.1 requires the packaged desktop
-  capability, or a paired session, for local data routes. Health and static identity routes remain
-  public. Existing v0.5.0 users should upgrade manually.
+5. **`unapplied-changes-lost-on-quit`**: If you quit Juno or restart the PC before applying changes Code made, they show as Interrupted next time and the Apply to project button is gone. Your project is not changed. Apply or discard the changes before you quit, or ask Code to make the change again.
+6. **`away-note-scope`**: While you were away covers chats, Code work and Missions since you were last here. Routines have no page of their own.
+7. **`no-drag-or-paste-files`**: You cannot drag or paste a file into the message box. Use the + button.
+8. **`app-icons-from-google`**: The icons on the connected apps screen are fetched from Google when you open it.
+9. **`provider-access`**: AI providers need your own account, network access and quota.
 
-## Open limitations
+## Not tested for this release
 
-1. **`windows-11-x64-only`** — Windows 11 x64 is the only qualified platform. Windows 10, ARM64,
-   32-bit Windows, macOS and Linux are not qualified.
-2. **`unsigned-installer`** — no Authenticode publisher identity or SmartScreen reputation.
-   Verify the published SHA-256; do not disable Windows security controls.
-3. **`manual-updates`** — Juno never downloads or runs an installer for you. The signed feed still
-   describes `0.4.2-rc.3`; v0.5.1 is a manual download and no in-app announcement is expected.
-4. **`no-in-place-downgrade`** — an older build may not read v0.5.1 data. Restore a pre-upgrade
-   backup into a fresh profile instead.
-5. **`provider-access`** — provider accounts, subscriptions, network access and quota are
-   required. Catalogues, availability and billing are controlled by the provider.
-6. **`provider-quota`** — provider quota and rate limits are external. Juno reports the condition
-   it observed; it cannot reset or bypass a provider quota.
-7. **`chatgpt-models-account-scoped`** — the ChatGPT-plan model list comes from the connected
-   account and can be empty or change. A saved model that is no longer offered is reported, never
-   silently replaced.
-8. **`code-requires-omp`** — Code execution needs the external OMP runtime. Boreal, Ariadne and
-   Codex are bundled; OMP is not.
-9. **`no-workspace-spend-cap`** — per-task ceilings apply, but Juno cannot enforce a hard
-   workspace-wide cap across every external provider route.
-10. **`ariadne-scope`** — Ariadne verifies owner-declared checks and the Code revision it is given;
-    it does not prove every model statement or tool side effect.
-11. **`read-only-code-scope`** — read-only Code observes the project copy it was given; changes
-    made by another program during the run are outside that copy.
-12. **`remote-paired-unqualified`** — the paired-device authorization suites pass, but a live
-    paired-device mutation run was not part of this qualification. Keep modeled actions in the
-    desktop app.
-13. **`accessibility-walkthrough-partial`** — keyboard, focus, contrast, text scaling, forced
-    colours and reduced motion are covered; a full NVDA/Narrator speech-output session was not
-    completed for this release.
-14. **`optional-runtimes-download`** — the browser engine, Android platform tools, cloudflared and
-    Whisper are optional downloads; a download still running is not treated as installed.
-15. **`clean-vm-not-run`** — a clean Windows 11 VM install/first run was not part of this
-    qualification. The interactive owner-session install passed.
-
-## Resolved in v0.5.1
-
-- `conversation-load-unavailable` — a stale local conversation pointer no longer strands the
-  workspace; the companion returns to a valid conversation and stored messages are kept.
-- `chatgpt-quota-shown-as-auth` — provider usage-limit prose is no longer shown as a connection
-  failure.
-- `reasoning-only-answer` — a response with reasoning but no answer text now fails the turn
-  instead of being shown as the reply.
-- `opencode-managed-install` — the managed runtime uses `@opencode/cli` 2.x and refreshes models
-  without restarting the app.
-- `provider-cards-disappear` — provider cards remain present while the optional catalogue loads
-  and after restart.
-- `chatgpt-single-model-save` — a sole eligible model saves correctly.
+10. **`live-runs-not-qualified`**: Code, Mission and Council runs used test stand-ins or were not run. A real AI provider was tried in chat only.
+11. **`own-services-not-tested`**: A real Composio key, and Tailscale from another network, were not tested.
+12. **`computer-input-not-exercised`**: Computer input (letting a companion use the mouse and keyboard) was not tested.
+13. **`dictation-not-tested`**: Dictation was not tested.
+14. **`update-rehearsal-scope`**: The update was rehearsed on this PC only, with test keys.
+15. **`clean-vm-not-run`**: A clean or second PC and Windows 10 were not tested.
+16. **`accessibility-walkthrough-partial`**: Screen readers and other assistive technology were not tested.
