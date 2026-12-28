@@ -68,10 +68,10 @@ installer's size and SHA-256 must match the signed record.
   paths and test endpoints.
 - The public distribution repository contains only release documentation and
   metadata. The application source remains private.
-- Third-party licence and notice files ship in `resources/licenses/`, including
-  the Apache-2.0 product licence, `NOTICE`, `THIRD-PARTY-NOTICES.md`,
-  Electron/Chromium notices, and the licences for the browser driver, CUA driver,
-  Codex runtime, Boreal and speech components.
+- Third-party licence and notice files ship with the app: `resources/licenses/`
+  (the Apache-2.0 product licence, `NOTICE`, `THIRD-PARTY-NOTICES.md`, browser
+  driver, CUA driver, Codex runtime and others), `resources/boreal/` (Boreal) and
+  the install folder (Electron and Chromium).
 
 ## Permission boundaries
 

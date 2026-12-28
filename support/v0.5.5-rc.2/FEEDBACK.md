@@ -1,4 +1,4 @@
-# Feedback and bug reports — Juno v0.5.5 Beta
+# Feedback and bug reports — Juno v0.5.5-rc.2 Beta
 
 Version `0.5.5-rc.2` · Windows 11 x64 · Unsigned installer
 
