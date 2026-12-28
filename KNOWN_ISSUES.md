@@ -1,6 +1,6 @@
 # Known issues and limitations — Juno v0.5.5 Beta
 
-Release `0.5.5-rc.2` · 2026-12-24 · Windows 11 x64 · Unsigned
+Release `0.5.5-rc.2` · 2026-12-28 · Windows 11 x64 · Unsigned
 
 The same records are published as structured data at
 [`support/v0.5.5-rc.2/known-issues.json`](support/v0.5.5-rc.2/known-issues.json). Older releases keep their own:
@@ -22,7 +22,7 @@ The same records are published as structured data at
 8. **`app-icons-from-google`**: The icons on the connected apps screen are fetched from Google when you open it.
 9. **`provider-access`**: AI providers need your own account, network access and quota.
 
-## Not tested for this release candidate
+## Not tested for this release
 
 10. **`live-runs-not-qualified`**: Code, Mission and Council runs used test stand-ins or were not run. A real AI provider was tried in chat only.
 11. **`own-services-not-tested`**: A real Composio key, and Tailscale from another network, were not tested.

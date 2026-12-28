@@ -1,6 +1,6 @@
 # Changelog
 
-## v0.5.5 Beta — 2026-12-24
+## v0.5.5 Beta — 2026-12-28
 
 A new look, Code beside your chat, and a short note of what happened while you were away. Juno Cloud and usage analytics are gone; connected apps and phone access away from home now need your own setup.
 

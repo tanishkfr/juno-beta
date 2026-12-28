@@ -8,14 +8,14 @@
   "channel": "beta",
   "platform": "win32-x64",
   "supportedWindows": "Windows 11 x64",
-  "releaseDate": "2026-12-24",
+  "releaseDate": "2026-12-28",
   "sourceCommit": "422d3b62266b0d505276ac1d693d93cd9293f772",
   "sourceAvailability": "Private application source is not part of this distribution repository. Only public release documentation and metadata are published here.",
   "artifactProvenance": {
     "qualifiedCandidate": "0.5.5-rc.2",
     "qualifiedCompactArtifact": "release/juno-0.5.5-rc.2-setup.exe",
     "publicationMethod": "Upload the recorded production installer byte for byte.",
-    "verification": "Built from commit 422d3b62. Release candidate, not published. See the release known issues for what was tested and what was not."
+    "verification": "Built from commit 422d3b62. Published byte for byte and downloaded back to check its SHA-256. See the release known issues for what was tested and what was not."
   },
   "buildIdentity": "Juno",
   "appId": "com.agent.app",
@@ -27,8 +27,7 @@
   "updates": {
     "mode": "signed in-app update for 0.5.2 and later",
     "announcementFeed": "https://tanishkfr.github.io/juno-update-feed/v2/beta/latest.juno.json",
-    "announcedVersion": "0.5.2-rc.1",
-    "versionNote": "0.5.5 is not announced until the owner signs and publishes the manifest."
+    "versionNote": "The announcement feed above records which version is offered inside the app."
   },
   "artifacts": [
     {
@@ -61,8 +60,7 @@
   "verification": {
     "installedTestBuild": "Code, Mission and Council not qualified against real AI providers; see the release known issues",
     "updateRehearsal": "Rehearsed on this PC only, with test keys; an update from the real public feed was not tested",
-    "productionInstallerRun": true,
-    "signedFeedUnchanged": true
+    "productionInstallerRun": true
   },
   "internalVersion": "0.5.5-rc.2"
 }
