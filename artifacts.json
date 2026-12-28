@@ -37,7 +37,7 @@
       "bytes": 154282619,
       "sha256": "bdf02def1ceb19dda623a14746524619fa777c456c6ac9d93fa2b585d53f835d",
       "default": true,
-      "provenance": "Production compact installer, build only.",
+      "provenance": "Production compact installer. Installed and tried by the owner in a separate Windows account on the build PC.",
       "includes": [
         "unified companion-first workspace",
         "Companions and Recent Work",
@@ -59,9 +59,9 @@
     }
   ],
   "verification": {
-    "installedTestBuild": "Not qualified against real AI providers; see the release known issues",
+    "installedTestBuild": "Code, Mission and Council not qualified against real AI providers; see the release known issues",
     "updateRehearsal": "Rehearsed on this PC only, with test keys; an update from the real public feed was not tested",
-    "productionInstallerRun": false,
+    "productionInstallerRun": true,
     "signedFeedUnchanged": true
   },
   "internalVersion": "0.5.5-rc.2"

@@ -88,8 +88,8 @@
     },
     {
       "id": "live-runs-not-qualified",
-      "title": "Real AI providers were not tested",
-      "description": "Chat, Code, Mission and Council runs used test stand-ins or were not run.",
+      "title": "Code, Missions and Council were not tested with a real AI provider",
+      "description": "Code, Mission and Council runs used test stand-ins or were not run. A real AI provider was tried in chat only.",
       "affectedVersions": [
         "0.5.5-rc.2"
       ],
@@ -114,9 +114,9 @@
       "status": "limitation"
     },
     {
-      "id": "voice-and-folder-picker-not-tested",
-      "title": "Voice, dictation and the folder picker were not tested",
-      "description": "Voice, dictation and choosing a project folder with the Windows folder picker were not tested.",
+      "id": "dictation-not-tested",
+      "title": "Dictation was not tested",
+      "description": "Dictation was not tested.",
       "affectedVersions": [
         "0.5.5-rc.2"
       ],

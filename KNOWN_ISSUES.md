@@ -24,10 +24,10 @@ The same records are published as structured data at
 
 ## Not tested for this release candidate
 
-10. **`live-runs-not-qualified`**: Chat, Code, Mission and Council runs used test stand-ins or were not run.
+10. **`live-runs-not-qualified`**: Code, Mission and Council runs used test stand-ins or were not run. A real AI provider was tried in chat only.
 11. **`own-services-not-tested`**: A real Composio key, and Tailscale from another network, were not tested.
 12. **`computer-input-not-exercised`**: Computer input (letting a companion use the mouse and keyboard) was not tested.
-13. **`voice-and-folder-picker-not-tested`**: Voice, dictation and choosing a project folder with the Windows folder picker were not tested.
+13. **`dictation-not-tested`**: Dictation was not tested.
 14. **`update-rehearsal-scope`**: The update was rehearsed on this PC only, with test keys.
 15. **`clean-vm-not-run`**: A clean or second PC and Windows 10 were not tested.
 16. **`accessibility-walkthrough-partial`**: Screen readers and other assistive technology were not tested.
